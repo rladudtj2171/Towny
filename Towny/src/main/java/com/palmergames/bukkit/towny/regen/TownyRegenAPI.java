@@ -317,7 +317,7 @@ public class TownyRegenAPI {
 				block = block.getRelative(blockData.getFacing().getOppositeFace());
 			}
 			ProtectionRegenTask task = new ProtectionRegenTask(Towny.getPlugin(), block);
-			task.setTask(Towny.getPlugin().getScheduler().runLater(block.getLocation(), task, (delay + count) * 20));
+			task.setTask(Towny.getPlugin().getScheduler().runLater(block.getLocation(), task, (delay + count)));
 			addProtectionRegenTask(task);
 
 			// If this was a TownyExplodingBlocksEvent we want to get the bukkit event from it first.
