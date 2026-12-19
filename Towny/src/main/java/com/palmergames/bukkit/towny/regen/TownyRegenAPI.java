@@ -293,7 +293,7 @@ public class TownyRegenAPI {
 	 * @return true if the protectiontask was begun successfully. 
 	 */
 	public static boolean beginProtectionRegenTask(Block block, int count, TownyWorld world, Event event) {
-		return beginProtectionRegenTask(block, count, Math.toIntExact(world.getPlotManagementWildRevertDelay()), world, event);
+		return beginProtectionRegenTask(block, count, 20 * Math.toIntExact(world.getPlotManagementWildRevertDelay()), world, event);
 	}
 
 	/**
