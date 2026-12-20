@@ -286,13 +286,13 @@ public class TownyAsciiMap {
 		int lineCount = 0;
 		// Variables have been rotated to fit N/S/E/W properly
 		for (int my = 0; my < lineHeight; my++) {
-			map[lineCount] = Component.empty().append(compass[lineCount < compass.length ? lineCount : 0]);
+			map[lineCount] = Component.empty();
 
 			for (int mx = lineWidth - 1; mx >= 0; mx--)
 				map[lineCount] = map[lineCount].append(townyMap[mx][my]);
 
 			if (lineCount < help.length)
-				map[lineCount] = map[lineCount].append(help[lineCount]);
+				map[lineCount] = map[lineCount];
 
 			lineCount++;
 		}
